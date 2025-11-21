@@ -1,0 +1,13 @@
+# Binaries
+bin/
+build/
+*.exe
+*.out
+*.dll
+
+# Go
+vendor/
+
+# IDE
+.vscode/
+.idea/
